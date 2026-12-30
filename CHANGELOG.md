@@ -7,6 +7,10 @@ to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
 ## [Unreleased]
 
+### Added
+
+-   Fabric support.
+
 ## [2.0.0] - 2026-07-13
 
 ### Changed

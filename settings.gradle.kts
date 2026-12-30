@@ -8,6 +8,12 @@ dependencyResolutionManagement {
             }
         }
     }
+    versionCatalogs {
+        create("libs") {
+            val refinedarchitectVersion = settings.providers.gradleProperty("refinedarchitectVersion").get()
+            from("com.refinedmods.refinedarchitect:refinedarchitect-versioning:${refinedarchitectVersion}")
+        }
+    }
 }
 
 pluginManagement {
@@ -29,6 +35,14 @@ pluginManagement {
     val refinedarchitectVersion = settings.providers.gradleProperty("refinedarchitectVersion").get()
     plugins {
         id("com.refinedmods.refinedarchitect.root").version(refinedarchitectVersion)
+        id("com.refinedmods.refinedarchitect.base").version(refinedarchitectVersion)
+        id("com.refinedmods.refinedarchitect.common").version(refinedarchitectVersion)
         id("com.refinedmods.refinedarchitect.neoforge").version(refinedarchitectVersion)
+        id("com.refinedmods.refinedarchitect.fabric").version(refinedarchitectVersion)
     }
 }
+
+rootProject.name = "rangedpumps"
+include("rangedpumps-common")
+include("rangedpumps-neoforge")
+include("rangedpumps-fabric")

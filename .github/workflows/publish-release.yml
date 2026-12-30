@@ -16,3 +16,4 @@ jobs:
       sonarqube: false
       curseforge: true
       modrinth: true
+      website-slug: 'ranged-pumps'

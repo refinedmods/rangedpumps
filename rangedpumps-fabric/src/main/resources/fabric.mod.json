@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "id": "rangedpumps",
+  "version": "${version}",
+  "name": "Ranged Pumps",
+  "description": "Ranged Pumps is a simple mod that adds a pump that pumps liquids in a range.",
+  "authors": [
+    "Refined Mods"
+  ],
+  "contact": {
+    "homepage": "https://refinedmods.com/ranged-pumps",
+    "sources": "https://github.com/refinedmods/rangedpumps",
+    "issues": "https://github.com/refinedmods/rangedpumps/issues"
+  },
+  "icon": "assets/rangedpumps/icon.png",
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.refinedmods.rangedpumps.fabric.ModInitializerImpl"
+    ]
+  },
+  "depends": {
+    "fabricloader": "*",
+    "fabric-api": "*",
+    "minecraft": "~26.1",
+    "java": ">=25",
+    "cloth-config2": "*",
+    "team_reborn_energy": "*"
+  }
+}
