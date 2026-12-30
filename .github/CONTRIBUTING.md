@@ -86,10 +86,6 @@ This project uses [Gitflow](https://www.atlassian.com/git/tutorials/comparing-wo
 
 Documentation must be kept up to date when adding or changing functionality.
 
-### Javadoc
-
-Javadoc is available after every release on https://refinedmods.com/javadoc/rangedpumps/.
-
 ### API annotations
 
 Public APIs must be annotated with an `@API` annotation
@@ -191,7 +187,6 @@ The workflow takes care of the following:
 - Running a build.
 - Publishing on [GitHub packages](https://github.com/refinedmods/rangedpumps/packages) and
   CreeperHost Maven.
-- Publishing Javadoc on [GitHub pages](https://github.com/refinedmods/javadoc).
 - Deploying on [GitHub releases](https://github.com/refinedmods/rangedpumps/releases).
 - Announcing the release on Discord and Twitter.
 - Creating a PR that merges `main` back into `develop` to get the changes to `CHANGELOG.md` and `build.gradle`
